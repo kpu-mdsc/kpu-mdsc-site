@@ -19,4 +19,4 @@ Kaishi Center for AI and Mathematical Data Science
 本センターでは、以下の教育プログラムを提供しています。
 
 * [AI・データリテラシープログラム](/education/literacy/)
-* [AI・データサイエンティストコース 応用基礎プログラム](/education/applied-basic/)
+* [AI・数理データサイエンス応用基礎プログラム](/education/applied-basic/)
